@@ -362,5 +362,10 @@
 	  	"sourceUrl": "https://raw.githubusercontent.com/javirm3/marimo-toml-editor/main/docs/demo.gif",
 		"image":  "javirm3__marimo-toml-editor.png",
 		"gif": "javirm3__marimo-toml-editor.gif"
+	},
+	{
+		"repo": "mortonanalytics/pymyIO",
+		"description": "d3 charts for Jupyter and Shiny: statistical layers, linked brushing, and LiDAR point clouds. Python sibling of the myIO R package.",
+		"image": "mortonanalytics__pymyIO.png"
 	}
 ]
